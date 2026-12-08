@@ -9,7 +9,7 @@
 <br>
 
 ## アクセス方法
-1. こちらの<b>[リンク](https://acupuncture-massage-management-system.up.railway.app/)</b>をクリック
+1. いずれかの<b>[リンク](https://acupuncture-massage-management-system.up.railway.app/)</b>をクリック
 2. ログイン画面で以下を入力しログイン
   - ユーザー名：``au-01``
   - パスワード：``au-01``
