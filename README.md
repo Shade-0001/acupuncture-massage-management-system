@@ -16,6 +16,6 @@
 <br>
 
 ## その他
-- <b>[要件定義書](https://drive.google.com/file/d/17RM4o_5WbO48yBDRFZVt0hWLwaKcc1FH/view?usp=sharing)</b>
-- <b>[フローチャート](https://drive.google.com/file/d/1Kew2oAq-JtCeY5wcOTqlxgp7JRTwn5x-/view?usp=sharing)</b>（ダウンロードしてからご覧ください。Googleドライブ上では拡大率が足りず読めません）
+- <b>[要件定義書](docs/鍼灸マッサージ管理システム_要件定義書_ver1.0.1.pdf)</b>
+- <b>[フローチャート](docs/Sinkyu-Massage-System_flowchart_ver1.0.3.pdf)</b>（ダウンロードしてからご覧ください）
 - <b>[データベース - ER図](docs/er-diagram-20260603.md)</b>
