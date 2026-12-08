@@ -1,6 +1,6 @@
 # [鍼灸マッサージ管理システム](https://acupuncture-massage-management-system.up.railway.app/)
 
-![ホーム画面](docs/screenshot-home.jpg)
+[![ホーム画面](docs/screenshot-home.jpg)](https://acupuncture-massage-management-system.up.railway.app/)
 <br>
 
 ## 概要
