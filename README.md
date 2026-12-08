@@ -1,4 +1,6 @@
 # [鍼灸マッサージ管理システム](https://acupuncture-massage-management-system.up.railway.app/)
+
+![ホーム画面](docs/screenshot-home.jpg)
 <br>
 
 ## 概要
@@ -16,4 +18,4 @@
 ## その他
 - <b>[要件定義書](https://drive.google.com/file/d/17RM4o_5WbO48yBDRFZVt0hWLwaKcc1FH/view?usp=sharing)</b>
 - <b>[フローチャート](https://drive.google.com/file/d/1Kew2oAq-JtCeY5wcOTqlxgp7JRTwn5x-/view?usp=sharing)</b>（ダウンロードしてからご覧ください。Googleドライブ上では拡大率が足りず読めません）
-- <b>[データベース - ER図]([docs/er-diagram.md](https://github.com/Shade-0001/acupuncture-massage-management-system/blob/main/docs/er-diagram-20260603.md))</b>
+- <b>[データベース - ER図](docs/er-diagram-20260603.md)</b>
