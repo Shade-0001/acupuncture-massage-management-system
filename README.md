@@ -17,3 +17,4 @@
 - <b>[要件定義書](https://drive.google.com/file/d/17RM4o_5WbO48yBDRFZVt0hWLwaKcc1FH/view?usp=sharing)</b>
 - <b>[フローチャート](https://drive.google.com/file/d/1Kew2oAq-JtCeY5wcOTqlxgp7JRTwn5x-/view?usp=sharing)</b>（ダウンロードしてからご覧ください。Googleドライブ上では拡大率が足りず読めません）
 - <b>[データベース - ER図](docs/er-diagram.md)</b>
+  [![データベース - ER図](docs/er-diagram.png)](docs/er-diagram.png)
